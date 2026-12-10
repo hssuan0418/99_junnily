@@ -1,0 +1,682 @@
+/* ========================================
+   MY FILM DIARY
+   Dreamy Japanese Retro / Film Editorial
+   ======================================== */
+
+/* 1. 全站設定與 Blue Dream 色票 */
+
+:root {
+  /* 全站背景：霧藍灰 */
+  --bg-color: #D9E2E5;
+
+  /* 卡片與紙張：柔和灰白 */
+  --paper-color: #EFF0EB;
+
+  /* 主要文字：深藍灰 */
+  --text-color: #495563;
+
+  /* 次要文字：柔和灰藍 */
+  --light-text: #7D8996;
+
+  /* 主要點綴：復古霧藍 */
+  --main-color: #9FAFBF;
+
+  /* 次要點綴：灰紫色 */
+  --sub-color: #B6A9BF;
+
+  /* 小標題與裝飾：褪色紫 */
+  --accent-color: #A18FA8;
+
+  /* 邊框：淡灰藍 */
+  --border-color: #C1CDD3;
+}
+
+
+* {
+  box-sizing: border-box;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  margin: 0;
+  color: var(--text-color);
+  font-family: Georgia, "Noto Serif TC", serif;
+  background:
+    radial-gradient(
+      ellipse at 15% 15%,
+      rgba(170, 187, 195, 0.25),
+      transparent 40%
+    ),
+    radial-gradient(
+      ellipse at 85% 60%,
+      rgba(185, 143, 131, 0.12),
+      transparent 40%
+    ),
+    var(--bg-color);
+}
+
+a {
+  color: inherit;
+  text-decoration: none;
+}
+
+button {
+  font: inherit;
+}
+
+/* 2. 導覽列 */
+
+/* Blue Dream 導覽列 */
+
+.navbar {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+
+  padding: 24px 8%;
+
+  background: rgba(239, 240, 235, 0.55);
+  border-bottom: 1px solid var(--border-color);
+
+  backdrop-filter: blur(12px);
+  -webkit-backdrop-filter: blur(12px);
+}
+
+.navbar .logo {
+  color: var(--text-color);
+  font-size: 14px;
+  font-weight: 400;
+  letter-spacing: 2px;
+  text-decoration: none;
+}
+
+.nav-links a {
+  color: var(--text-color);
+  font-size: 11px;
+  letter-spacing: 1.5px;
+  text-decoration: none;
+  opacity: 0.75;
+  transition: opacity 0.3s ease;
+}
+
+.nav-links a:hover {
+  opacity: 1;
+}
+
+
+
+.nav-links {
+  display: flex;
+  gap: 28px;
+  font-family: Arial, sans-serif;
+  font-size: 12px;
+  letter-spacing: 1px;
+}
+
+
+/* 3. 首頁主視覺 */
+
+/* Blue Dream 首頁 */
+
+.hero {
+  min-height: 520px;
+  padding: 110px 20px 100px;
+
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+
+  text-align: center;
+
+  background:
+    radial-gradient(
+      ellipse at 25% 35%,
+      rgba(255, 255, 255, 0.65),
+      transparent 55%
+    ),
+    radial-gradient(
+      ellipse at 80% 75%,
+      rgba(182, 169, 191, 0.28),
+      transparent 55%
+    );
+
+  position: relative;
+  overflow: hidden;
+}
+
+.hero h1 {
+  font-size: clamp(42px, 7vw, 76px);
+  font-weight: 400;
+  letter-spacing: 5px;
+  line-height: 1.5;
+  color: var(--text-color);
+  margin: 0 0 20px;
+}
+
+.hero-description {
+  font-size: 12px;
+  line-height: 2.2;
+  letter-spacing: 1.5px;
+  color: var(--light-text);
+  margin: 0;
+}
+
+.hero .eyebrow {
+  font-size: 10px;
+  letter-spacing: 4px;
+  color: var(--accent-color);
+  margin-bottom: 20px;
+}
+
+
+.eyebrow {
+  margin: 0 0 18px;
+  color: var(--accent-color);
+  font-family: Arial, sans-serif;
+  font-size: 10px;
+  letter-spacing: 4px;
+  text-transform: uppercase;
+}
+
+
+/* 4. 按鈕 */
+.explore-button {
+  display: inline-block;
+  margin-top: 35px;
+  padding: 13px 32px;
+  border: 1px solid var(--main-color);
+  border-radius: 2px;
+  background: transparent;
+  color: var(--text-color);
+  font-size: 11px;
+  letter-spacing: 2px;
+  cursor: pointer;
+  transition: background 0.3s ease, color 0.3s ease;
+}
+
+.explore-button:hover {
+  background: var(--main-color);
+  color: var(--paper-color);
+}
+
+/* 5. 內容區 */
+.section {
+  padding: 70px 8%;
+}
+
+.section-heading {
+  margin-bottom: 40px;
+  text-align: center;
+}
+
+.section-heading h2,
+.feedback-section h2 {
+  margin-top: 0;
+  font-size: 36px;
+  font-weight: normal;
+}
+
+.section-heading > p:last-child {
+  color: var(--light-text);
+  font-size: 14px;
+}
+
+/* 6. 相簿卡片 */
+.album-grid {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 30px;
+}
+
+.album-card {
+  display: block;
+  width: 100%;
+  padding: 0;
+  border: none;
+  background: transparent;
+  color: inherit;
+  text-align: left;
+  cursor: pointer;
+}
+
+
+/* Blue Dream 相簿卡片 */
+
+.album-card img {
+  display: block;
+  width: 100%;
+  aspect-ratio: 4 / 5;
+  object-fit: cover;
+
+  background: var(--paper-color);
+  padding: 5px;
+  box-sizing: border-box;
+
+  filter: saturate(0.88) contrast(0.96);
+
+  box-shadow: 0 5px 20px rgba(73, 85, 99, 0.10);
+
+  transition:
+    transform 0.4s ease,
+    filter 0.4s ease,
+    box-shadow 0.4s ease;
+}
+
+.album-card:hover img {
+  transform: translateY(-4px);
+  filter: saturate(1) contrast(1);
+
+  box-shadow: 0 10px 28px rgba(73, 85, 99, 0.15);
+}
+
+.album-card h3 {
+  color: var(--text-color);
+  font-size: 15px;
+  font-weight: 400;
+  letter-spacing: 1px;
+}
+
+.album-card p {
+  color: var(--light-text);
+  font-size: 11px;
+  letter-spacing: 1px;
+}
+
+
+/* 7. 相簿內的照片展示區 */
+.photo-grid {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 24px 16px;
+}
+
+.photo-card {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  min-width: 0;
+}
+
+.photo-card img,
+.photo-grid img {
+  display: block;
+  width: 100%;
+  aspect-ratio: 3 / 4;
+  object-fit: cover;
+  background: var(--paper-color);
+  filter: saturate(0.88) contrast(0.96);
+}
+
+.photo-card img {
+  cursor: zoom-in;
+}
+
+.photo-film {
+  margin: 6px 0 10px;
+  color: var(--light-text);
+  font-size: 10px;
+  font-weight: 400;
+  letter-spacing: 0.6px;
+  opacity: 0.85;
+  text-align: center;
+}
+
+/* 8. 下載按鈕 */
+.download-button {
+  display: inline-block;
+  margin-top: 12px;
+  padding: 9px 20px;
+  border: 1px solid var(--border-color);
+  border-radius: 30px;
+  background: transparent;
+  color: var(--text-color);
+  font-family: Arial, sans-serif;
+  font-size: 11px;
+  letter-spacing: 1px;
+  text-decoration: none;
+  transition: background 0.25s ease, color 0.25s ease;
+}
+
+.download-button:hover {
+  background: var(--main-color);
+  color: white;
+}
+
+/* 9. 返回按鈕 */
+.back-button {
+  margin-bottom: 35px;
+  padding: 10px 18px;
+  border: 1px solid var(--border-color);
+  border-radius: 2px;
+  background: var(--paper-color);
+  color: var(--text-color);
+  cursor: pointer;
+  transition: background 0.3s ease, color 0.3s ease;
+}
+
+.back-button:hover {
+  background: var(--main-color);
+  color: white;
+}
+
+/* 10. 照片放大視窗 */
+.photo-modal {
+  position: fixed;
+  inset: 0;
+  z-index: 9999;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  padding: 50px 20px;
+  background: rgba(25, 25, 23, 0.94);
+}
+
+.photo-modal[hidden] {
+  display: none !important;
+}
+
+.photo-modal img {
+  display: block;
+  max-width: 90vw;
+  max-height: 85vh;
+  width: auto;
+  height: auto;
+  object-fit: contain;
+}
+
+.close-modal {
+  position: absolute;
+  top: 20px;
+  right: 28px;
+  border: none;
+  background: transparent;
+  color: white;
+  font-size: 42px;
+  font-weight: normal;
+  line-height: 1;
+  cursor: pointer;
+}
+
+.close-modal:hover {
+  opacity: 0.65;
+}
+
+.photo-nav {
+  position: absolute;
+  top: 50%;
+  width: 48px;
+  height: 48px;
+  transform: translateY(-50%);
+  border: none;
+  border-radius: 50%;
+  background: rgba(255, 255, 255, 0.12);
+  color: white;
+  font-size: 22px;
+  cursor: pointer;
+  transition: background 0.2s ease;
+}
+
+.photo-nav:hover {
+  background: rgba(255, 255, 255, 0.28);
+}
+
+.prev-photo {
+  left: 24px;
+}
+
+.next-photo {
+  right: 24px;
+}
+
+.photo-counter {
+  position: absolute;
+  right: 0;
+  bottom: 12px;
+  left: 0;
+  color: white;
+  font-family: Arial, sans-serif;
+  font-size: 12px;
+  letter-spacing: 2px;
+  text-align: center;
+}
+
+/* 11. 回饋區（若目前 HTML 還有使用留言區，保留這些樣式） */
+.feedback-section {
+  padding: 90px 20px;
+  background: rgba(182, 169, 191, 0.18);
+  text-align: center;
+}
+
+.feedback-section > p:not(.eyebrow) {
+  color: var(--light-text);
+  font-size: 14px;
+  line-height: 1.8;
+}
+
+.feedback-form {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+  width: min(100%, 520px);
+  margin: 35px auto 0;
+  text-align: left;
+}
+
+.feedback-form label {
+  color: var(--text-color);
+  font-size: 13px;
+}
+
+.feedback-form input,
+.feedback-form textarea {
+  width: 100%;
+  padding: 14px;
+  border: 1px solid var(--border-color);
+  border-radius: 4px;
+  background: var(--paper-color);
+  color: var(--text-color);
+  font: inherit;
+  font-size: 14px;
+}
+
+.feedback-form input:focus,
+.feedback-form textarea:focus {
+  outline: 1px solid var(--main-color);
+  border-color: var(--main-color);
+}
+
+.feedback-form textarea {
+  resize: vertical;
+  line-height: 1.7;
+}
+
+.feedback-form button {
+  align-self: center;
+  cursor: pointer;
+}
+
+.feedback-status {
+  min-height: 24px;
+  margin-top: 15px;
+  font-size: 13px;
+}
+
+.feedback-list-section {
+  width: min(100%, 700px);
+  margin: 55px auto 0;
+  text-align: left;
+}
+
+.feedback-list-section h3 {
+  margin-bottom: 24px;
+  font-size: 23px;
+  font-weight: normal;
+  text-align: center;
+}
+
+.feedback-list {
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+}
+
+.feedback-item {
+  padding: 20px;
+  border-bottom: 1px solid var(--border-color);
+  background: rgba(255, 255, 255, 0.3);
+}
+
+.feedback-item h4 {
+  margin: 0 0 8px;
+  font-size: 15px;
+  font-weight: normal;
+}
+
+.feedback-item p {
+  margin: 0;
+  color: var(--light-text);
+  font-size: 14px;
+  line-height: 1.8;
+  overflow-wrap: anywhere;
+}
+
+.feedback-item time {
+  display: block;
+  margin-top: 10px;
+  color: var(--light-text);
+  font-family: Arial, sans-serif;
+  font-size: 11px;
+}
+
+/* 12. 頁尾 */
+footer {
+  padding: 25px 20px;
+  color: var(--light-text);
+  font-family: Arial, sans-serif;
+  font-size: 11px;
+  text-align: center;
+}
+
+/* 13. 隱藏元素 */
+[hidden] {
+  display: none !important;
+}
+
+/* 14. 平板與手機版 */
+@media (max-width: 700px) {
+  .navbar {
+    padding: 20px 5%;
+  }
+
+  .logo {
+    font-size: 16px;
+  }
+
+  .nav-links {
+    gap: 12px;
+    font-size: 10px;
+  }
+
+  .hero {
+    min-height: 420px;
+    padding: 90px 20px 75px;
+  }
+
+  .hero h1 {
+    font-size: clamp(38px, 9vw, 58px);
+    letter-spacing: 3px;
+  }
+
+  .section {
+    padding: 50px 5%;
+  }
+
+  .section-heading h2,
+  .feedback-section h2 {
+    font-size: 28px;
+  }
+
+  .album-grid,
+  .photo-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 20px 14px;
+  }
+}
+
+@media (max-width: 600px) {
+  .photo-modal {
+    padding: 45px 12px;
+  }
+
+  .photo-modal img {
+    max-width: 96vw;
+    max-height: 80vh;
+  }
+
+  .close-modal {
+    top: 14px;
+    right: 18px;
+    font-size: 36px;
+  }
+
+  .photo-nav {
+    width: 38px;
+    height: 38px;
+    font-size: 17px;
+  }
+
+  .prev-photo {
+    left: 10px;
+  }
+
+  .next-photo {
+    right: 10px;
+  }
+}
+
+@media (max-width: 420px) {
+  .navbar {
+    align-items: flex-start;
+    gap: 14px;
+  }
+
+  .nav-links {
+    flex-wrap: wrap;
+    justify-content: flex-end;
+  }
+
+  .hero h1 {
+    font-size: 38px;
+    letter-spacing: 2px;
+  }
+
+  .hero-description {
+    font-size: 11px;
+    letter-spacing: 1px;
+  }
+}
+
+.about-layout{display:grid;grid-template-columns:1fr 1fr;gap:32px;align-items:center;max-width:900px;margin:auto}.about-layout img{width:100%;object-fit:cover}.gallery-tools{display:flex;gap:16px;align-items:center;flex-wrap:wrap;margin-bottom:24px}.gallery-tools select{padding:8px;background:var(--paper-color);color:var(--text-color);border:1px solid var(--border-color)}@media(max-width:700px){.about-layout{grid-template-columns:1fr}}
+
+
+/* About Me — editorial film diary */
+#about { border-top: 1px solid var(--border-color); padding-top: 84px; padding-bottom: 84px; }
+#about .section-heading { margin-bottom: 46px; }
+#about .about-layout { max-width: 900px; grid-template-columns: minmax(0,1fr) minmax(0,1fr); gap: clamp(24px,6vw,80px); align-items: center; }
+#about .about-print { margin: 0; padding: 10px 10px 0; background: var(--paper-color); box-shadow: 0 8px 26px rgba(73,85,99,.12); transform: rotate(-1.5deg); }
+#about .about-print img { display: block; width: 100%; height: auto; object-fit: contain; }
+#about .about-print figcaption { display:flex; justify-content:space-between; flex-wrap:wrap; gap:8px; padding: 15px 4px; font-size: 11px; letter-spacing: 1px; color: var(--text-color); }
+#about .about-print figcaption span { font: 9px Arial,sans-serif; letter-spacing: 2px; color: var(--light-text); }
+#about .about-copy { padding: 12px 0; min-width: 0; }
+#about .about-kicker { font: 10px Arial,sans-serif; letter-spacing: 2px; color: var(--accent-color); margin: 0 0 18px; }
+#about .about-copy h3 { font-size: clamp(28px,4vw,43px); font-weight: 400; line-height: 1.25; letter-spacing: -.5px; margin: 0 0 24px; }
+#about .about-intro { font-size: 14px; line-height: 2; letter-spacing: 1px; margin: 0 0 28px; }
+#about .about-gear { border-top: 1px solid var(--border-color); padding-top: 18px; }
+#about .about-gear p { font: 10px Arial,sans-serif; letter-spacing: 2px; color: var(--light-text); margin: 0 0 12px; }
+#about .about-gear span { display:block; font-size: 13px; line-height: 1.9; letter-spacing: .5px; }
+#about .about-signature { font-style: italic; color: var(--accent-color); font-size: 16px; margin: 26px 0 0; }
+@media(max-width:700px) { #about { padding-top: 54px; padding-bottom: 54px; } #about .about-layout { grid-template-columns: minmax(0,1fr); gap: 30px; max-width: 460px; } #about .about-print { transform:none; } #about .about-copy { padding: 0 8px; } }

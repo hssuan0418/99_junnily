@@ -1,0 +1,17 @@
+/* Shared editorial footer */
+.home-editorial #about{padding:0;border:0;margin:0;height:0;min-height:0}
+body footer.site-footer{box-sizing:border-box;width:100%;max-width:none;margin:48px 0 0;padding:52px 8% 24px;background:#495563;color:#EFF0EB;text-align:left;font-size:14px;line-height:1.7;border:0}
+.site-footer .footer-inner{max-width:1100px;margin:auto}.site-footer .footer-about{display:flex;align-items:center;gap:32px;padding-bottom:32px}.site-footer .footer-about img{width:180px;height:180px;object-fit:cover;border:5px solid #EFF0EB;box-sizing:border-box}.site-footer h2{font-size:34px;font-weight:400;margin:4px 0;color:#EFF0EB}.site-footer .footer-brand{font-size:20px;color:#EFF0EB}.site-footer p{margin:4px 0;color:#D9E2E5}.site-footer .footer-label{font-size:11px;letter-spacing:2px;color:#C1CDD3}.site-footer .footer-columns{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:28px;border-top:1px solid #7D8996;padding:28px 0}.site-footer h3{font-size:12px;letter-spacing:1.5px;font-weight:600;color:#EFF0EB;margin:0 0 12px}.site-footer a{display:block;color:#D9E2E5;text-decoration:none;margin:4px 0}.site-footer a:hover,.site-footer a:focus-visible{text-decoration:underline}.site-footer [hidden]{display:none!important}.site-footer .footer-ig:not([hidden])+.footer-ig-placeholder{display:none}.site-footer .footer-bottom{display:flex;justify-content:space-between;align-items:center;gap:16px;border-top:1px solid #7D8996;padding-top:18px;font-size:12px}.site-footer .footer-bottom p{color:#C1CDD3}
+@media(max-width:700px){body footer.site-footer{padding:32px 5% 20px;margin-top:32px}.site-footer .footer-about{gap:18px;align-items:flex-start}.site-footer .footer-about img{width:112px;height:140px;flex-shrink:0}.site-footer h2{font-size:27px}.site-footer .footer-columns{grid-template-columns:repeat(2,minmax(0,1fr));gap:20px}.site-footer .footer-brand{font-size:17px}}@media(max-width:360px){.site-footer .footer-about{flex-wrap:wrap}.site-footer .footer-columns{grid-template-columns:1fr}}
+
+/* Compact footer: preserve the full-width information layout. */
+body footer.site-footer{margin-top:36px;padding:28px 8% 16px;line-height:1.5}
+.site-footer .footer-about{gap:24px;padding-bottom:18px}
+.site-footer .footer-about img{width:132px;height:112px;border-width:3px;flex-shrink:0}
+.site-footer h2{font-size:28px;margin:2px 0}
+.site-footer .footer-brand{font-size:18px}
+.site-footer .footer-columns{padding:16px 0;gap:24px}
+.site-footer h3{margin-bottom:7px}
+.site-footer a{margin:2px 0}
+.site-footer .footer-bottom{padding-top:10px}
+@media(max-width:700px){body footer.site-footer{padding:22px 5% 14px;margin-top:28px}.site-footer .footer-about{gap:14px;padding-bottom:14px}.site-footer .footer-about img{width:92px;height:100px}.site-footer h2{font-size:24px}.site-footer .footer-columns{padding:14px 0;gap:14px}.site-footer .footer-brand{font-size:16px}}

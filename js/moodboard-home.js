@@ -1,0 +1,1 @@
+(()=>{const t=document.getElementById('mb-recent');if(!t||!window.MoodDemo)return;t.replaceChildren(...MoodDemo.all().slice(0,6).map(MoodDemo.card));document.getElementById('mb-prev').onclick=()=>t.scrollBy({left:-210,behavior:'smooth'});document.getElementById('mb-next').onclick=()=>t.scrollBy({left:210,behavior:'smooth'});})();
