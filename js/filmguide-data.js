@@ -1,7 +1,34 @@
 window.filmGuideCatalog = {
-'Kodak Gold 200':{iso:200,can:'#d5b04f',band:'#a6533e',colors:['#d4b574','#a3a77f','#d9c5a5','#8c9dad'],desc:'偏暖、懷舊的彩色負片，適合陽光充足的日常。',scene:'晴天、旅行、街景',tip:'先從白天戶外開始；室內注意光線與曝光。',note:''},
-'Kodak ColorPlus 200':{iso:200,can:'#d5b05b',band:'#b87948',colors:['#d2aa79','#9b9b81','#c6a397','#b3b6b1'],desc:'經典彩色負片，適合練習日常攝影。',scene:'散步、生活、晴天',tip:'選擇自然光充足的場景練習。',note:''}};
-Object.assign(window.filmGuideCatalog, {
+  "Kodak Gold 200": {
+    "iso": 200,
+    "can": "#d5b04f",
+    "band": "#a6533e",
+    "colors": [
+      "#d4b574",
+      "#a3a77f",
+      "#d9c5a5",
+      "#8c9dad"
+    ],
+    "desc": "偏暖、懷舊的彩色負片，適合陽光充足的日常。",
+    "scene": "晴天、旅行、街景",
+    "tip": "先從白天戶外開始；室內注意光線與曝光。",
+    "note": ""
+  },
+  "Kodak ColorPlus 200": {
+    "iso": 200,
+    "can": "#d5b05b",
+    "band": "#b87948",
+    "colors": [
+      "#d2aa79",
+      "#9b9b81",
+      "#c6a397",
+      "#b3b6b1"
+    ],
+    "desc": "經典彩色負片，適合練習日常攝影。",
+    "scene": "散步、生活、晴天",
+    "tip": "選擇自然光充足的場景練習。",
+    "note": ""
+  },
   "Kodak UltraMax 400": {
     "iso": 400,
     "can": "#d4ad37",
@@ -62,4 +89,4 @@ Object.assign(window.filmGuideCatalog, {
     "tip": "先確認實際底片規格。",
     "note": ""
   }
-});
+};

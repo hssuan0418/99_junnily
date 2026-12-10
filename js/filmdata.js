@@ -7,15 +7,15 @@ const filmRolls = [
     "photos": [
       {
         "src": "images/film01/photo01.jpg",
-        "film": "Kodak Gold 200"
+        "film": "Fujifilm 200"
       },
       {
         "src": "images/film01/photo02.jpg",
-        "film": "Fujifilm 400"
+        "film": "Fujifilm 200"
       },
       {
         "src": "images/film01/photo03.jpg",
-        "film": "Kodak ColorPlus 200"
+        "film": "Fujifilm 200"
       },
       {
         "src": "images/album-1/387bfcdd-ed4b-4451-b1a0-4d2065d175c0.jpg",
