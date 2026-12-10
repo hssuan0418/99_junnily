@@ -46,3 +46,22 @@
 .club #photo-gallery #back-button svg {flex:none;}
 @media(pointer:coarse){.club #photo-gallery #back-button{min-height:44px;}}
 @media(prefers-reduced-motion:reduce){.club #photo-gallery #back-button{transition:none;}}
+
+/* Unified footer across all public pages */
+body.club { min-height:100vh; min-height:100dvh; }
+body.club > footer.club-footer {
+  box-sizing:border-box; width:100%; max-width:none;
+  flex:0 0 auto; min-height:56px; margin:auto 0 0;
+  padding:16px 4%; border:0; background:#202020; color:#ECECE8;
+  display:flex; align-items:center; justify-content:space-between;
+  flex-wrap:nowrap; gap:12px; text-align:left;
+  font:400 11px/1.4 Arial,sans-serif; letter-spacing:0;
+}
+body.club > footer.club-footer > strong {
+  font:600 13px/1.4 Arial,sans-serif; letter-spacing:0; margin:0;
+}
+body.club > footer.club-footer > span { margin:0; text-align:right; white-space:nowrap; }
+@media(max-width:700px){
+  body.club > footer.club-footer {padding:16px 4%; font-size:10px;}
+  body.club > footer.club-footer > strong {font-size:12px;}
+}
