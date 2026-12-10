@@ -32,3 +32,17 @@
 .club .club-nav #club-toggle svg,.club .club-nav .club-ig svg{width:26px;height:26px;display:block;flex:none;}
 .club .club-nav #club-toggle span{display:none;}
 .club .club-nav #club-toggle:hover,.club .club-nav .club-ig:hover{color:#283F79;}
+
+/* Compact capsule back button */
+.club #photo-gallery #back-button {
+  display:inline-flex; align-items:center; justify-content:center; gap:5px;
+  width:auto; min-width:0; min-height:30px; padding:6px 13px;
+  border:1px solid #202020; border-radius:999px;
+  background:transparent; color:#202020; box-shadow:none;
+  font:400 11px/1.2 Arial,sans-serif; letter-spacing:1px;
+  cursor:pointer; transition:background-color .2s ease,color .2s ease;
+}
+.club #photo-gallery #back-button:hover {background:#202020;color:#fff;transform:none;}
+.club #photo-gallery #back-button svg {flex:none;}
+@media(pointer:coarse){.club #photo-gallery #back-button{min-height:44px;}}
+@media(prefers-reduced-motion:reduce){.club #photo-gallery #back-button{transition:none;}}
