@@ -60,6 +60,18 @@ const filmRolls = [
       {
         "src": "images/album-1/387bfcdd-ed4b-4451-b1a0-4d2065d175c0.jpg",
         "film": "Kodak FunSaver"
+      },
+      {
+        "src": "images/album-1/a13be41a-0ed4-4fde-8484-1e22374fa119.jpg",
+        "film": "Kodak FunSaver"
+      },
+      {
+        "src": "images/album-1/538064ed-9b90-4033-8c9a-a1400ca8b928.jpg",
+        "film": "Kodak FunSaver"
+      },
+      {
+        "src": "images/album-1/8ab7dd26-adcb-4c0c-94f4-229bae46d2ae.jpg",
+        "film": "Kodak FunSaver"
       }
     ]
   },
@@ -71,15 +83,15 @@ const filmRolls = [
     "photos": [
       {
         "src": "images/film02/photo01.jpg",
-        "film": "Fujifilm 400"
+        "film": "Fujifilm QuickSnap"
       },
       {
         "src": "images/film02/photo02.jpg",
-        "film": "Kodak Gold 200"
+        "film": "Fujifilm QuickSnap"
       },
       {
         "src": "images/film02/photo03.jpg",
-        "film": "Kodak Gold 200"
+        "film": "Fujifilm QuickSnap"
       }
     ]
   },
