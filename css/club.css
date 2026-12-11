@@ -65,3 +65,17 @@ body.club > footer.club-footer > span { margin:0; text-align:right; white-space:
   body.club > footer.club-footer {padding:16px 4%; font-size:10px;}
   body.club > footer.club-footer > strong {font-size:12px;}
 }
+
+/* Shared page rhythm and typography */
+body.club { --page-gutter:8%; --page-top:40px; --page-bottom:48px; --heading-gap:32px; --heading-font:"Barlow Condensed","Arial Narrow",Impact,sans-serif; }
+body.club > .club-header { flex:0 0 auto; }
+body.club > .club-header .club-nav { min-height:80px; padding:18px 4%; }
+body.club #albums.section, body.club #photo-gallery.section, body.club #film-guide.section { width:100%; max-width:none; margin:0; padding:var(--page-top) var(--page-gutter) var(--page-bottom); border-top:0; }
+body.club #albums .section-heading, body.club #photo-gallery .section-heading, body.club #film-guide .section-heading, body.club .darkroom .dr-heading { max-width:900px; margin:0 auto var(--heading-gap); padding:0; border:0; text-align:center; }
+body.club .section-heading .eyebrow, body.club .darkroom .eyebrow, body.club .club-about .eyebrow { font:400 11px/1.5 Arial,"PingFang TC","Microsoft JhengHei",sans-serif; letter-spacing:2px; margin:0 0 10px; }
+body.club #albums .section-heading h2, body.club #photo-gallery .section-heading h2, body.club #film-guide .section-heading h2, body.club .darkroom h1, body.club .club-about h1 { font-family:var(--heading-font); font-size:clamp(36px,5vw,56px); font-weight:800; line-height:1.1; letter-spacing:.015em; margin:0; text-transform:uppercase; overflow-wrap:anywhere; }
+body.club .section-heading h2 + p, body.club .darkroom .dr-intro { font-size:14px; line-height:1.6; margin:10px 0 0; color:var(--light-text); }
+body.club .darkroom { width:min(720px,calc(100% - 2 * var(--page-gutter))); padding:var(--page-top) 0 var(--page-bottom); }
+body.club .club-about { width:min(1000px,calc(100% - 2 * var(--page-gutter))); margin:var(--page-top) auto var(--page-bottom); align-items:start; }
+body.club .club-about h1 { margin-bottom:16px; }
+@media(max-width:700px){ body.club { --page-gutter:5%; --page-top:28px; --page-bottom:36px; --heading-gap:24px; } body.club > .club-header .club-nav { min-height:68px; padding:12px 4%; } }
