@@ -3,26 +3,14 @@ const filmRolls = [
     "id": 1,
     "name": "ctep camp",
     "date": "2026.08",
-    "cover": "images/film01/photo01.jpg",
+    "cover": "images/album-1/photo01.jpg",
     "photos": [
       {
-        "src": "images/film01/photo01.jpg",
+        "src": "images/album-1/photo01.jpg",
         "film": "Fujifilm 200"
       },
       {
-        "src": "images/film01/photo02.jpg",
-        "film": "Fujifilm 200"
-      },
-      {
-        "src": "images/film01/photo03.jpg",
-        "film": "Fujifilm 200"
-      },
-      {
-        "src": "images/album-1/387bfcdd-ed4b-4451-b1a0-4d2065d175c0.jpg",
-        "film": "Kodak oneshot800"
-      },
-      {
-        "src": "images/album-1/e7bfa044-9d90-45d9-817b-190711024996.jpg",
+        "src": "images/album-1/photo03.jpg",
         "film": "Fujifilm 200"
       },
       {
@@ -34,11 +22,19 @@ const filmRolls = [
         "film": "Fujifilm 200"
       },
       {
-        "src": "images/album-1/db60419b-1474-4757-b08c-9bc0819993de.jpg",
+        "src": "images/album-1/photo02.jpg",
+        "film": "Fujifilm 200"
+      },
+      {
+        "src": "images/album-1/e7bfa044-9d90-45d9-817b-190711024996.jpg",
         "film": "Fujifilm 200"
       },
       {
         "src": "images/album-1/65d706f4-f2a7-49f9-be5a-4a6695763bb6.jpg",
+        "film": "Fujifilm 200"
+      },
+      {
+        "src": "images/album-1/db60419b-1474-4757-b08c-9bc0819993de.jpg",
         "film": "Fujifilm 200"
       },
       {
@@ -60,6 +56,10 @@ const filmRolls = [
       {
         "src": "images/album-1/b1ed6b9b-ba35-474f-ad71-4677b44c5cd4.jpg",
         "film": "Kodak UltraMax 400"
+      },
+      {
+        "src": "images/album-1/387bfcdd-ed4b-4451-b1a0-4d2065d175c0.jpg",
+        "film": "Kodak oneshot800"
       }
     ]
   },
@@ -84,26 +84,6 @@ const filmRolls = [
     ]
   },
   {
-    "id": 1796874188678,
-    "name": "korea'25",
-    "date": "2025.06",
-    "cover": "images/album-1796874188678/163be294-e04e-4404-a1c3-e58a935e55af.jpg",
-    "photos": [
-      {
-        "src": "images/album-1796874188678/163be294-e04e-4404-a1c3-e58a935e55af.jpg",
-        "film": "Fujifilm C100"
-      },
-      {
-        "src": "images/album-1796874188678/e69784b3-a428-4cdc-87be-6271bc184cce.jpg",
-        "film": "Fujifilm C100"
-      },
-      {
-        "src": "images/album-1796874188678/da4c4c52-28a4-4ae3-b52a-ce4b7278822b.jpg",
-        "film": "Fujifilm C100"
-      }
-    ]
-  },
-  {
     "id": 1796874416570,
     "name": "singapore'25",
     "date": "2025.06",
@@ -120,6 +100,26 @@ const filmRolls = [
       {
         "src": "images/album-1796874416570/92779aad-70a9-4a67-a2a6-adcf3d532c90.jpg",
         "film": "Kodak UltraMax 400"
+      }
+    ]
+  },
+  {
+    "id": 1796874188678,
+    "name": "korea'25",
+    "date": "2025.06",
+    "cover": "images/album-1796874188678/163be294-e04e-4404-a1c3-e58a935e55af.jpg",
+    "photos": [
+      {
+        "src": "images/album-1796874188678/163be294-e04e-4404-a1c3-e58a935e55af.jpg",
+        "film": "Fujifilm C100"
+      },
+      {
+        "src": "images/album-1796874188678/e69784b3-a428-4cdc-87be-6271bc184cce.jpg",
+        "film": "Fujifilm C100"
+      },
+      {
+        "src": "images/album-1796874188678/da4c4c52-28a4-4ae3-b52a-ce4b7278822b.jpg",
+        "film": "Fujifilm C100"
       }
     ]
   }
