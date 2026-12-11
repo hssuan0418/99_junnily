@@ -20,6 +20,50 @@ const filmRolls = [
       {
         "src": "images/album-1/387bfcdd-ed4b-4451-b1a0-4d2065d175c0.jpg",
         "film": "Kodak oneshot800"
+      },
+      {
+        "src": "images/album-1/e7bfa044-9d90-45d9-817b-190711024996.jpg",
+        "film": "Fujifilm 200"
+      },
+      {
+        "src": "images/album-1/4e2afbd2-cb46-4456-baa6-a7f5c0e5e84e.jpg",
+        "film": "Fujifilm 200"
+      },
+      {
+        "src": "images/album-1/65be5bdb-8f12-4c88-9867-3b548a6c8982.jpg",
+        "film": "Fujifilm 200"
+      },
+      {
+        "src": "images/album-1/db60419b-1474-4757-b08c-9bc0819993de.jpg",
+        "film": "Fujifilm 200"
+      },
+      {
+        "src": "images/album-1/13c05f91-f253-4c36-89fa-73ef98cf0301.jpg",
+        "film": "Fujifilm 200"
+      },
+      {
+        "src": "images/album-1/65d706f4-f2a7-49f9-be5a-4a6695763bb6.jpg",
+        "film": "Fujifilm 200"
+      },
+      {
+        "src": "images/album-1/f1fa6ca2-6a1a-46be-9a3b-0eda030f2c55.jpg",
+        "film": "Fujifilm 200"
+      },
+      {
+        "src": "images/album-1/6635414e-64a2-4a8d-ba32-054a1c1afced.jpg",
+        "film": "Kodak Gold 200"
+      },
+      {
+        "src": "images/album-1/789624ce-3c4c-466e-821d-ff7f7a4c309a.jpg",
+        "film": "Kodak UltraMax 400"
+      },
+      {
+        "src": "images/album-1/6b45d629-0d3a-4d67-b2b9-faf25eb6d5eb.jpg",
+        "film": "Kodak UltraMax 400"
+      },
+      {
+        "src": "images/album-1/b1ed6b9b-ba35-474f-ad71-4677b44c5cd4.jpg",
+        "film": "Kodak UltraMax 400"
       }
     ]
   },
