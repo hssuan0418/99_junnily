@@ -84,7 +84,7 @@ window.filmGuideCatalog = {
     ],
     "featured": ""
   },
-  "Fujifilm QuickSnap Flash 400": {
+  "Fujifilm QuickSnap": {
     "type": "彩色負片",
     "desc": "簡單的一次性相機！內建 ISO 400 彩色負片、固定對焦鏡頭及閃光燈。尤其適合在晴天或光線充足的戶外使用。不過因為有內建閃光燈所以室內也可以拍攝。充足的光線下色彩呈現自然、清爽的感覺，尤其藍天綠地拍起來很漂亮！\n",
     "scene": "白天旅行、海邊、戶外活動",
