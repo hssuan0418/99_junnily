@@ -6,12 +6,11 @@ const photos=filmRolls.flatMap(a=>a.photos||[]);const names=Object.keys(catalog)
 let active=names[0],tab=0;
 root.innerHTML=`<div class="section-heading"><p class="eyebrow">萱萱ㄉ底片手冊</p>
 <h2>My First Film</h2>
-<p>你是第一次拍底片ㄇ？</p>
-<p>我教你！</p></div>
+<p>你是第一次拍底片ㄇ？我教你！</p></div>
 <div class="fg-wrap"><div class="fg-small">來看看我都用什麼底片哇</div>
 <div class="fg-rolls"></div><div class="fg-paper fg-detail"></div>
 
-<div class="fg-paper"><p class="fg-small">來做個小小測驗！</p>
+<div class="fg-paper"><p class="fg-small">做個小小測驗尋找你的命定</p>
 <h3>找找你適合的底片</h3><form class="fg-quiz">
 <fieldset><legend>01 / 你最常在哪種光線下拍照？</legend><label><input type="radio" name="light" value="day" required> 晴天戶外</label><label><input type="radio" name="light" value="mixed" required> 陰天或室內外都會ㄟ</label><label><input type="radio" name="light" value="night" required> 夜晚或是較暗的室內</label></fieldset><fieldset><legend>02 / 你喜歡哪種照片風格？</legend><label><input type="radio" name="tone" value="warm" required> 溫暖懷舊</label><label><input type="radio" name="tone" value="fresh" required> 自然清新</label><label><input type="radio" name="tone" value="bold" required> 色彩鮮豔有對比</label><label><input type="radio" name="tone" value="any" required> 選不出來</label></fieldset><button class="fg-action">Find My Film ✧</button> <button type="reset" class="fg-action">重新測驗</button><div class="fg-result" aria-live="polite"></div></form></div>
 
