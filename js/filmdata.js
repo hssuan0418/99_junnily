@@ -59,7 +59,7 @@ const filmRolls = [
       },
       {
         "src": "images/album-1/387bfcdd-ed4b-4451-b1a0-4d2065d175c0.jpg",
-        "film": "Kodak oneshot800"
+        "film": "Kodak FunSaver"
       }
     ]
   },
