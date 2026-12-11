@@ -38,10 +38,6 @@ const filmRolls = [
         "film": "Fujifilm 200"
       },
       {
-        "src": "images/album-1/13c05f91-f253-4c36-89fa-73ef98cf0301.jpg",
-        "film": "Fujifilm 200"
-      },
-      {
         "src": "images/album-1/65d706f4-f2a7-49f9-be5a-4a6695763bb6.jpg",
         "film": "Fujifilm 200"
       },
@@ -51,7 +47,7 @@ const filmRolls = [
       },
       {
         "src": "images/album-1/6635414e-64a2-4a8d-ba32-054a1c1afced.jpg",
-        "film": "Kodak Gold 200"
+        "film": "Kodak UltraMax 400"
       },
       {
         "src": "images/album-1/789624ce-3c4c-466e-821d-ff7f7a4c309a.jpg",
