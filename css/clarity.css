@@ -1,0 +1,5 @@
+.clarity-consent{position:fixed;bottom:16px;left:16px;z-index:9999;width:min(360px,calc(100% - 32px));box-sizing:border-box;background:#ecece8;color:#202020;border:1px solid #283f79;padding:14px;font:13px/1.6 Arial,sans-serif;box-shadow:0 4px 16px #0002}
+.clarity-consent[hidden]{display:none!important}
+.clarity-consent p{margin:0 0 10px}
+.clarity-consent button{font:inherit;background:transparent;color:#283f79;border:1px solid #283f79;padding:7px 12px;margin:0 8px 0 0;cursor:pointer}
+.clarity-settings{background:none;color:inherit;border:0;text-decoration:underline;font:inherit;cursor:pointer;padding:4px}
