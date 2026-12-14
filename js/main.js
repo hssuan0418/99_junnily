@@ -28,6 +28,7 @@ function showCurrentPhoto() {
 
 // 開啟放大視窗
 function openPhotoModal(photos, index, filmName) {
+  window.junnilyEvent?.("photo_view");
   currentPhotos = photos;
   currentPhotoIndex = index;
   currentFilmName = filmName;
@@ -124,6 +125,7 @@ function renderAlbums() {
 let activeAlbum;
 const filter = document.getElementById("film-filter");
 function openAlbum(film, keepFilter = false) {
+  if (!keepFilter) window.junnilyEvent?.("album_open");
   activeAlbum = film;
   if (!keepFilter) {
     filter.replaceChildren(new Option("全部底片", ""));
@@ -199,4 +201,4 @@ renderAlbums();
 
 
 filter.addEventListener("change",()=>{if(activeAlbum)openAlbum(activeAlbum,true)});
-document.getElementById("zip-download").addEventListener("click",async()=>{if(!activeAlbum)return;const button=document.getElementById("zip-download");button.disabled=true;try{if(typeof JSZip==="undefined")throw Error("ZIP 套件未載入");const zip=new JSZip();for(const [i,p] of activeAlbum.photos.entries()){const r=await fetch(p.src);if(!r.ok)throw Error("找不到照片："+p.src);zip.file((i+1)+"-"+p.src.split("/").pop(),await r.blob());}const url=URL.createObjectURL(await zip.generateAsync({type:"blob"}));const a=document.createElement("a");a.href=url;a.download="film-roll.zip";a.click();setTimeout(()=>URL.revokeObjectURL(url),60000);}catch(e){alert(e.message)}finally{button.disabled=false}});
+document.getElementById("zip-download").addEventListener("click",async()=>{if(!activeAlbum)return;const button=document.getElementById("zip-download");button.disabled=true;try{if(typeof JSZip==="undefined")throw Error("ZIP 套件未載入");const zip=new JSZip();for(const [i,p] of activeAlbum.photos.entries()){const r=await fetch(p.src);if(!r.ok)throw Error("找不到照片："+p.src);zip.file((i+1)+"-"+p.src.split("/").pop(),await r.blob());}const url=URL.createObjectURL(await zip.generateAsync({type:"blob"}));const a=document.createElement("a");a.href=url;a.download="film-roll.zip";a.click();window.junnilyEvent?.("album_download");setTimeout(()=>URL.revokeObjectURL(url),60000);}catch(e){alert(e.message)}finally{button.disabled=false}});

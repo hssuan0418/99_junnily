@@ -1,0 +1,5 @@
+.analytics-consent{position:fixed;bottom:16px;left:16px;z-index:9999;width:min(320px,calc(100% - 32px));box-sizing:border-box;background:#ecece8;color:#202020;border:1px solid #283f79;padding:10px;font:12px/1.5 Arial,sans-serif;box-shadow:0 4px 16px #0002}
+.analytics-consent[hidden]{display:none!important}
+.analytics-consent p{margin:0 0 10px}
+.analytics-consent button{font:inherit;background:transparent;color:#283f79;border:1px solid #283f79;padding:7px 12px;margin:0 8px 0 0;cursor:pointer}
+.analytics-settings{background:none;color:inherit;border:0;text-decoration:underline;font:inherit;cursor:pointer;padding:4px}
