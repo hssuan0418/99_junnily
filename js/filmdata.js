@@ -3,7 +3,7 @@ const filmRolls = [
     "id": 1,
     "name": "ctep camp",
     "date": "2026.08",
-    "cover": "images/album-1/photo01.jpg",
+    "cover": "images/album-1/4e2afbd2-cb46-4456-baa6-a7f5c0e5e84e.jpg",
     "photos": [
       {
         "src": "images/album-1/4e2afbd2-cb46-4456-baa6-a7f5c0e5e84e.jpg",
@@ -159,7 +159,7 @@ const filmRolls = [
     "id": 1797477388233,
     "name": "和好如初",
     "date": "2022.6",
-    "cover": "images/album-1797477388233/be848e60-5171-4c01-8da7-2d20d83b7e43.jpg",
+    "cover": "images/album-1797477388233/f5c5d438-525d-4d23-99f3-0e9106bea60a.jpg",
     "photos": [
       {
         "src": "images/album-1797477388233/be848e60-5171-4c01-8da7-2d20d83b7e43.jpg",
@@ -180,6 +180,114 @@ const filmRolls = [
       {
         "src": "images/album-1797477388233/9141f7d2-5013-4c72-97f1-9078443a42d8.jpg",
         "film": "Kodak Extar 100"
+      }
+    ]
+  },
+  {
+    "id": 1797478629240,
+    "name": "鍋巴",
+    "date": "2025.06",
+    "cover": "images/album-1797478629240/04162685-5e42-4641-b209-fa2cc5f94279.jpg",
+    "photos": [
+      {
+        "src": "images/album-1797478629240/11fa17db-9bda-491d-b887-4afddf0f7867.jpg",
+        "film": "Kodak UltraMax 400"
+      },
+      {
+        "src": "images/album-1797478629240/b105df36-bf84-49a2-b41c-13f368b7bbd8.jpg",
+        "film": "Kodak 250D"
+      },
+      {
+        "src": "images/album-1797478629240/81583d3f-1bba-485d-a02c-fb116fb257ff.jpg",
+        "film": "Kodak UltraMax 400"
+      },
+      {
+        "src": "images/album-1797478629240/04162685-5e42-4641-b209-fa2cc5f94279.jpg",
+        "film": "Kodak UltraMax 400"
+      },
+      {
+        "src": "images/album-1797478629240/f50e3dd2-88b1-4030-a179-1b4ae885daf7.jpg",
+        "film": "Fujifilm QuickSnap"
+      },
+      {
+        "src": "images/album-1797478629240/67606239-103b-481e-ba46-7f701905a82c.jpg",
+        "film": "Fujifilm QuickSnap"
+      },
+      {
+        "src": "images/album-1797478629240/42e0f107-ef69-4d35-8571-c58a3e7cd782.jpg",
+        "film": "Kodak 250D"
+      },
+      {
+        "src": "images/album-1797478629240/b6eda211-c594-48b6-8917-ebeb3f3b6d17.jpg",
+        "film": "Kodak 250D"
+      }
+    ]
+  },
+  {
+    "id": 1797478014434,
+    "name": "nocgc16",
+    "date": "2025.06",
+    "cover": "images/album-1797478014434/85e02201-5c7c-4cb3-b00a-567be66a723e.jpg",
+    "photos": [
+      {
+        "src": "images/album-1797478014434/85e02201-5c7c-4cb3-b00a-567be66a723e.jpg",
+        "film": "Kodak UltraMax 400"
+      },
+      {
+        "src": "images/album-1797478014434/e10e3211-4194-41b9-880c-3e4957008556.jpg",
+        "film": "Kodak UltraMax 400"
+      },
+      {
+        "src": "images/album-1797478014434/3ed5aa1e-b866-42f6-b403-4c4c700f437a.jpg",
+        "film": "Fujifilm QuickSnap"
+      },
+      {
+        "src": "images/album-1797478014434/45627a9f-9e80-4ced-af7f-0afba90adfeb.jpg",
+        "film": "Fujifilm QuickSnap"
+      },
+      {
+        "src": "images/album-1797478014434/67af85a6-0351-462f-945f-caa11b62aa95.jpg",
+        "film": "Fujifilm QuickSnap"
+      },
+      {
+        "src": "images/album-1797478014434/8a6241b5-c9ba-4592-83ed-50b646464052.jpg",
+        "film": "Fujifilm QuickSnap"
+      },
+      {
+        "src": "images/album-1797478014434/226f254c-0d71-4fb0-9de5-109d1dcffe87.jpg",
+        "film": "Kodak UltraMax 400"
+      },
+      {
+        "src": "images/album-1797478014434/1a5307d4-e64c-4947-8dd7-5aa812cc5431.jpg",
+        "film": "Kodak Gold 200"
+      },
+      {
+        "src": "images/album-1797478014434/9c3be1e1-c6c0-458e-832f-bbfaa314265a.jpg",
+        "film": "Fjifilm X-TRA 400"
+      },
+      {
+        "src": "images/album-1797478014434/d1a43fb0-dfc7-468f-83d9-937d42059657.jpg",
+        "film": "Fjifilm X-TRA 400"
+      },
+      {
+        "src": "images/album-1797478014434/d34b3a52-164f-4d45-bfd8-17a661a5f4f5.jpg",
+        "film": "Fjifilm X-TRA 400"
+      },
+      {
+        "src": "images/album-1797478014434/2889ac58-f9f9-45e3-b347-26f601fee10e.jpg",
+        "film": "NARA 5219"
+      },
+      {
+        "src": "images/album-1797478014434/fd373fe8-2f7c-49ac-a2bc-8b84002eb2f1.jpeg",
+        "film": "Kodak 5219"
+      },
+      {
+        "src": "images/album-1797478014434/42a20756-0351-4773-8ce5-22be5a490791.jpeg",
+        "film": "Kodak 5219"
+      },
+      {
+        "src": "images/album-1797478014434/be4a0ee5-d523-48e1-82bb-eb11782752bb.jpeg",
+        "film": "Kodak 5219"
       }
     ]
   }
