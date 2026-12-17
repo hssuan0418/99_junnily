@@ -131,22 +131,26 @@ const filmRolls = [
     "id": 1796874416570,
     "name": "singapore'25",
     "date": "2025.06",
-    "cover": "images/album-1796874416570/ba75bcb8-8161-4746-898e-fdf10c5dddaa.jpg",
+    "cover": "images/album-1796874416570/3435ab49-745f-43eb-90bd-eb2d8b8349ed.jpg",
     "photos": [
       {
-        "src": "images/album-1796874416570/ba75bcb8-8161-4746-898e-fdf10c5dddaa.jpg",
-        "film": "Kodak UltraMax 400"
-      },
-      {
-        "src": "images/album-1796874416570/798f5974-4fb4-40c6-9a4d-d01be27b1cbc.jpg",
-        "film": "Kodak UltraMax 400"
-      },
-      {
-        "src": "images/album-1796874416570/92779aad-70a9-4a67-a2a6-adcf3d532c90.jpg",
+        "src": "images/album-1796874416570/f6992f30-9bbd-4629-bd8e-e1924f178bfe.jpg",
         "film": "Kodak UltraMax 400"
       },
       {
         "src": "images/album-1796874416570/3435ab49-745f-43eb-90bd-eb2d8b8349ed.jpg",
+        "film": "Kodak UltraMax 400"
+      },
+      {
+        "src": "images/album-1796874416570/dd7578cf-53ec-4296-8603-936da21702a4.jpg",
+        "film": "Kodak C100"
+      },
+      {
+        "src": "images/album-1796874416570/eb672c65-3963-4c66-b078-f5b716ed8826.jpg",
+        "film": "Kodak UltraMax 400"
+      },
+      {
+        "src": "images/album-1796874416570/30e2bc28-fb96-4979-842d-9df6c95e77f5.jpg",
         "film": "Kodak UltraMax 400"
       },
       {
@@ -162,12 +166,8 @@ const filmRolls = [
         "film": "Kodak C100"
       },
       {
-        "src": "images/album-1796874416570/dd7578cf-53ec-4296-8603-936da21702a4.jpg",
-        "film": "Kodak C100"
-      },
-      {
         "src": "images/album-1796874416570/445f002b-72d2-4665-9d97-c91517971063.jpg",
-        "film": "Kodak Gold 200"
+        "film": "Kodak C100"
       }
     ]
   },
@@ -175,19 +175,11 @@ const filmRolls = [
     "id": 1796874188678,
     "name": "korea'25",
     "date": "2025.06",
-    "cover": "images/album-1796874188678/163be294-e04e-4404-a1c3-e58a935e55af.jpg",
+    "cover": "images/album-1796874188678/af287041-0c32-4109-b3ab-d7dfa6e5f0fd.jpg",
     "photos": [
       {
-        "src": "images/album-1796874188678/163be294-e04e-4404-a1c3-e58a935e55af.jpg",
-        "film": "Fujifilm C100"
-      },
-      {
-        "src": "images/album-1796874188678/da4c4c52-28a4-4ae3-b52a-ce4b7278822b.jpg",
-        "film": "Fujifilm C100"
-      },
-      {
-        "src": "images/album-1796874188678/e69784b3-a428-4cdc-87be-6271bc184cce.jpg",
-        "film": "Fujifilm C100"
+        "src": "images/album-1796874188678/c2b63b6f-5fe8-42f1-9482-7e46a8b514b0.jpg",
+        "film": "Kodak C100"
       },
       {
         "src": "images/album-1796874188678/af287041-0c32-4109-b3ab-d7dfa6e5f0fd.jpg",
@@ -195,6 +187,18 @@ const filmRolls = [
       },
       {
         "src": "images/album-1796874188678/cbe28191-1d60-441a-b6ac-ee98c5241ac6.jpg",
+        "film": "Kodak C100"
+      },
+      {
+        "src": "images/album-1796874188678/fc36e0a2-e387-42f3-ace5-86af44c01a3b.jpg",
+        "film": "Kodak C100"
+      },
+      {
+        "src": "images/album-1796874188678/d82b0dc1-0d79-400c-ace7-9dcfbe91df46.jpg",
+        "film": "Kodak C100"
+      },
+      {
+        "src": "images/album-1796874188678/6cda5044-a92b-4db1-a984-57fc6abeea25.jpg",
         "film": "Kodak C100"
       }
     ]
