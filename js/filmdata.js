@@ -131,7 +131,7 @@ const filmRolls = [
     "id": 1796874416570,
     "name": "singapore'25",
     "date": "2025.06",
-    "cover": "images/album-1796874416570/3435ab49-745f-43eb-90bd-eb2d8b8349ed.jpg",
+    "cover": "images/album-1796874416570/f6992f30-9bbd-4629-bd8e-e1924f178bfe.jpg",
     "photos": [
       {
         "src": "images/album-1796874416570/f6992f30-9bbd-4629-bd8e-e1924f178bfe.jpg",
@@ -175,7 +175,7 @@ const filmRolls = [
     "id": 1796874188678,
     "name": "korea'25",
     "date": "2025.06",
-    "cover": "images/album-1796874188678/af287041-0c32-4109-b3ab-d7dfa6e5f0fd.jpg",
+    "cover": "images/album-1796874188678/c2b63b6f-5fe8-42f1-9482-7e46a8b514b0.jpg",
     "photos": [
       {
         "src": "images/album-1796874188678/c2b63b6f-5fe8-42f1-9482-7e46a8b514b0.jpg",
@@ -235,7 +235,7 @@ const filmRolls = [
     "id": 1797478629240,
     "name": "鍋巴",
     "date": "2025.06",
-    "cover": "images/album-1797478629240/04162685-5e42-4641-b209-fa2cc5f94279.jpg",
+    "cover": "images/album-1797478629240/11fa17db-9bda-491d-b887-4afddf0f7867.jpg",
     "photos": [
       {
         "src": "images/album-1797478629240/11fa17db-9bda-491d-b887-4afddf0f7867.jpg",
@@ -343,7 +343,7 @@ const filmRolls = [
     "id": 1797479818283,
     "name": "月月",
     "date": "always",
-    "cover": "images/album-1797479818283/09580eb4-23d3-4969-860a-2a0c8781a39d.jpg",
+    "cover": "images/album-1797479818283/fa25a77f-933b-4560-a80c-78e6941e4625.jpg",
     "photos": [
       {
         "src": "images/album-1797479818283/8b2ce602-63af-4de5-9269-e724edd3a65e.jpg",
