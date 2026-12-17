@@ -83,8 +83,12 @@ const filmRolls = [
     "id": 2,
     "name": "japan'26",
     "date": "2026.01",
-    "cover": "images/film02/photo01.jpg",
+    "cover": "images/album-2/5627af10-4a67-4cb3-9f42-7caebe5c70a2.jpg",
     "photos": [
+      {
+        "src": "images/album-2/5627af10-4a67-4cb3-9f42-7caebe5c70a2.jpg",
+        "film": "Fujifilm QuickSnap"
+      },
       {
         "src": "images/film02/photo01.jpg",
         "film": "Fujifilm QuickSnap"
@@ -95,6 +99,30 @@ const filmRolls = [
       },
       {
         "src": "images/film02/photo03.jpg",
+        "film": "Fujifilm QuickSnap"
+      },
+      {
+        "src": "images/album-2/00746b1e-87fe-4b4b-afd3-62f5d144529f.jpg",
+        "film": "Fujifilm QuickSnap"
+      },
+      {
+        "src": "images/album-2/e484f19f-88b5-439a-8485-288e2ca143a7.jpg",
+        "film": "Fujifilm QuickSnap"
+      },
+      {
+        "src": "images/album-2/97d86534-394f-4dda-8374-bda27387d594.jpg",
+        "film": "Fujifilm QuickSnap"
+      },
+      {
+        "src": "images/album-2/54394608-d2c0-432d-baae-e5dd6c819ff0.jpg",
+        "film": "Fujifilm QuickSnap"
+      },
+      {
+        "src": "images/album-2/1f79ad66-7c6d-4934-9a9c-b0dde70c6edf.jpg",
+        "film": "Fujifilm QuickSnap"
+      },
+      {
+        "src": "images/album-2/cba35274-d824-4ebb-bc3c-a8e084365d5f.jpg",
         "film": "Fujifilm QuickSnap"
       }
     ]
@@ -304,6 +332,26 @@ const filmRolls = [
       {
         "src": "images/album-1797479818283/6309b13a-ec8f-4f60-a772-f435f2a7b230.jpg",
         "film": "Fujifilm 200"
+      },
+      {
+        "src": "images/album-1797479818283/f4ab4eb2-ef59-4fa5-875e-596d19b74ebe.jpg",
+        "film": "Kodak FunSaver"
+      },
+      {
+        "src": "images/album-1797479818283/4810e4ba-528d-488a-abb2-7d18ca071935.jpg",
+        "film": "Kodak FunSaver"
+      },
+      {
+        "src": "images/album-1797479818283/95bc45f8-7211-41ec-b87c-64451af5dc2f.jpg",
+        "film": "Kodak FunSaver"
+      },
+      {
+        "src": "images/album-1797479818283/ef9c67b3-b97a-4ed9-9037-a727074ee5c3.jpg",
+        "film": "Kodak UltraMax 400"
+      },
+      {
+        "src": "images/album-1797479818283/16e01707-8576-4d57-9bae-c39664e372f8.jpg",
+        "film": "Kodak UltraMax 400"
       }
     ]
   }
